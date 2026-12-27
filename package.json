@@ -1,0 +1,37 @@
+{
+  "name": "orbita-calendar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check:ui": "npm run build && node tests/browser.mjs",
+    "lint": "npx --yes eslint@9 server scripts tests/browser.mjs && tsc --noEmit",
+    "format": "npx --yes prettier@3 --write src server scripts tests vite.config.ts",
+    "demo": "npm run build && node scripts/demo.mjs",
+    "check:rss": "node scripts/check-rss.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "saxes": "6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "jsdom": "26.1.0",
+    "playwright": "1.64.1",
+    "typescript": "5.7.3",
+    "vite": "8.3.5",
+    "vitest": "5.0.5"
+  }
+}
